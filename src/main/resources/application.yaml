@@ -1,3 +1,12 @@
 spring:
   application:
     name: order-producer
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: kuldeep
+    password: kuldeep
+
+server:
+    port: 9002
